@@ -15,30 +15,22 @@
   };
 
   const TEXT_EN_TO_ZH = {
-    "Fifth Place Award": "第五名",
+    "2022–Present": "2022–至今",
+    "Top-5 Finalist": "全球前五（Finalist）",
+    "IROS 2025 InternUtopia VLN Challenge": "IROS 2025 InternUtopia VLN 国际挑战赛",
     "Shanghai AI Lab": "上海人工智能实验室",
-    "InternUtopia VLN Challenge at IROS 2025": "IROS 2025 InternUtopia VLN 国际挑战赛",
-    "Postgraduate Studentship for PhD": "博士生全额奖学金",
-    "HKUST(GZ)": "香港科技大学（广州）",
-    "CNY 15,000 per month": "15,000 元 / 月",
-    "Outstanding Award": "优秀奖",
+    "Full Postgraduate Fellowship": "博士及硕士全额奖学金",
+    "HKUST (Guangzhou)": "香港科技大学（广州）",
+    "Ph.D. & M.Phil. Full Studentship": "博硕全程全额资助",
+    "Investors' Choice Award": "最受投资人青睐奖",
+    "HKUST INNOTECH": "港科大科创嘉年华（INNOTECH）",
+    "Autonomous Retail Robot (Jacobi.ai)": "自主零售补货机器人（雅可比机器人）",
+    "Finalist (Top 6)": "决赛前六（Finalist）",
+    "Qilu Weather AI Algorithm Challenge": "齐鲁气象智能算法挑战赛",
     "Shandong Information Industry Association": "山东省信息产业协会",
-    "Top 6 in Qilu Weather Algorithm Challenge": "齐鲁气象算法挑战赛前 6 名",
-    "Champion": "冠军",
-    "Campus Squash Tournament": "校园壁球比赛",
-    "Postgraduate Studentship for MPhil": "硕士生全额奖学金",
-    "CNY 10,000 per month": "10,000 元 / 月",
-    "Outstanding Individual Award": "优秀个人奖",
-    "Huawei Jiangxi Office": "华为江西代表处",
-    "Top 10": "前 10 名",
-    '"Future Star" Award': "“明日之星”奖",
+    'Outstanding Individual (Top 10) & "Future Star"': '优秀个人（前 10）& “明日之星”',
     "Huawei": "华为",
-    "Top 20%": "前 20%",
-    "Academic Excellence Award": "优秀学生奖学金",
-    "Sun Yat-sen University": "中山大学",
-    "Third Prize": "三等奖",
-    "Guangdong Education Department": "广东省教育厅",
-    "Top 8% in Electronic Design Competition": "全国大学生电子设计竞赛省赛前 8%"
+    "Incl. 2021 Service Breakthrough Award": "含 2021 服务新赛道突破奖"
   };
 
   const LINK_LABEL_ZH = [
@@ -83,7 +75,7 @@
     ["#nav-highlights", "演示"],
     ["#nav-pubs", "论文"],
     ["#nav-exp", "经历"],
-    ["#nav-awards", "荣誉"],
+    ["#nav-awards", "服务与荣誉"],
 
     ["#bio-name", "龚泽颖"],
     ["#bio-alt-name", "Zeying Gong"],
@@ -134,7 +126,12 @@
     ["#edu-bs-head", '<div class="timeline-org">中山大学</div><div class="timeline-period">2017.09 – 2021.07</div>'],
     ["#edu-bs-body", '<div class="timeline-role">电子信息科学与技术 · 工学学士</div><p class="timeline-note">导师：饶彬教授。</p>'],
 
-    ["#heading-awards", "奖项荣誉"],
+    ["#heading-awards", "学术服务与荣誉"],
+    ["#sub-service", '<i class="fas fa-award"></i> 学术服务与专利'],
+    ["#service-card", '<div class="service-row"><span class="service-label"><i class="fas fa-sitemap"></i> 国际赛事联合组织</span><div class="service-val"><a href="https://robosense2025.github.io/track2" target="_blank" rel="noopener noreferrer"><strong>IROS 2025 RoboSense Challenge</strong></a> — Track 2（社交导航赛道）联合组织者</div></div><div class="service-row"><span class="service-label"><i class="fas fa-magnifying-glass"></i> 顶会与顶刊审稿人</span><div class="service-val"><span class="venue-chips"><span class="venue-chip">ICRA</span><span class="venue-chip">IROS</span><span class="venue-chip">IEEE RA-L</span><span class="venue-chip">IEEE T-ASE</span><span class="venue-chip">IEEE T-ITS</span><span class="venue-chip">ACM THRI</span></span></div></div><div class="service-row"><span class="service-label"><i class="fas fa-certificate"></i> 专利成果</span><div class="service-val">具身零售机器人 PCT 国际专利申请（雅可比机器人）；集群无人机电磁计算发明专利（<a href="https://xueshu.baidu.com/usercenter/paper/show?paperid=1y5h0x901c2406n0rv4n0cg0d5482032&site=xueshu_se" target="_blank" rel="noopener noreferrer">专利链接</a>）</div></div>'],
+    ["#sub-honors", '<i class="fas fa-trophy"></i> 精选荣誉'],
+    ["#sub-athletics", '<i class="fas fa-person-running"></i> 运动与综合风采'],
+    ["#athletics-grid", '<div class="athletics-card"><span class="athletics-icon"><i class="fas fa-trophy"></i></span><div><div class="athletics-title">冠军 — 港科广校园壁球比赛</div><div class="athletics-sub">2023 · 香港科技大学（广州）</div></div></div><div class="athletics-card"><span class="athletics-icon"><i class="fas fa-medal"></i></span><div><div class="athletics-title">马拉松完赛与校园长跑获奖</div><div class="athletics-sub">获多项马拉松完赛奖牌，参与中山大学阿里体育校园跑等长跑赛事</div></div></div>'],
     ["#footer-copy", "© 2026 龚泽颖（Zeying Gong）· 更新于 2026 年 12 月"],
     ["#footer-top", "返回顶部 ↑"]
   ];
