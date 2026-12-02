@@ -258,16 +258,18 @@ a:hover {
 }
 
 .inline-org-logo {
-  width: 15px;
-  height: 15px;
+  height: 18px;
+  width: auto;
+  max-width: 32px;
   border-radius: 3px;
   object-fit: contain;
-  background: #ffffff;
-  border: 1px solid var(--border);
-  padding: 1px;
   margin-right: 4px;
-  vertical-align: -2.5px;
+  vertical-align: -3.5px;
   display: inline-block;
+}
+
+[data-theme="dark"] .inline-org-logo {
+  filter: drop-shadow(0 0 0.6px rgba(255, 255, 255, 0.28));
 }
 
 .interest-tags {
@@ -812,13 +814,13 @@ a:hover {
 }
 
 .org-logo {
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   border-radius: 10px;
   border: 1px solid var(--border);
   background: #ffffff;
   object-fit: contain;
-  padding: 3px;
+  padding: 4px;
   flex-shrink: 0;
   box-shadow: var(--shadow-sm);
 }
@@ -835,7 +837,7 @@ a:hover {
 
 .timeline-card {
   display: grid;
-  grid-template-columns: 46px minmax(0, 1fr);
+  grid-template-columns: 50px minmax(0, 1fr);
   gap: 15px;
   align-items: start;
   padding: 13px 16px;
