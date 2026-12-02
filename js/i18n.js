@@ -16,9 +16,9 @@
 
   const TEXT_EN_TO_ZH = {
     "2022–Present": "2022–至今",
-    "Top-5 Finalist": "全球前五（Finalist）",
+    "Finalist": "决赛入围（Finalist）",
     "IROS 2025 InternUtopia VLN Challenge": "IROS 2025 InternUtopia VLN 国际挑战赛",
-    "Shanghai AI Lab": "上海人工智能实验室",
+    "Top 5 · Shanghai AI Lab": "全球前五 · 上海人工智能实验室",
     "Full Postgraduate Fellowship": "博士及硕士全额奖学金",
     "HKUST (Guangzhou)": "香港科技大学（广州）",
     "Ph.D. & M.Phil. Full Studentship": "博硕全程全额资助",
