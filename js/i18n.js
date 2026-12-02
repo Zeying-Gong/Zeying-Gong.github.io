@@ -243,7 +243,7 @@
     if (resumeLink) {
       resumeLink.setAttribute(
         "href",
-        currentLang === "zh" ? "CV/龚泽颖_简历_202611.pdf" : "CV/Zeying_Gong_Resume_EN.pdf"
+        currentLang === "zh" ? "CV/龚泽颖_简历_202612.pdf" : "CV/Zeying_Gong_Resume_EN.pdf"
       );
     }
 
