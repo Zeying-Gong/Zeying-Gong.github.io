@@ -2,685 +2,828 @@
 <html lang="en">
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
     <title>Zeying Gong</title>
-
     <meta name="author" content="Zeying Gong">
+    <meta name="description" content="Zeying Gong — PhD Student in Embodied AI at HKUST(GZ), researching Embodied AI, Agentic Robotics, and World-Action Models.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/UST.svg.png" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="icon" href="web_logo_v2.png" type="image/x-icon">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css?v=20261202j">
   </head>
 
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-      <tbody>
-        <tr style="padding:0px">
-          <td style="padding:0px">
-            <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-              <tbody>
-                <tr style="padding:0px">
-                  <td style="padding:2.5%;width:63%;vertical-align:middle">
-                    <p class="name" style="text-align: center; font-size: 24px;">
-                      <strong>Zeying Gong</strong>
-                    </p>
-                    <p>I am a second-year PhD student at <a href="https://www.hkust-gz.edu.cn">Hong Kong University of Science and Technology, Guangzhou</a>, under the primary supervision of <a href="https://junweiliang.me/" target="_blank" rel="noopener noreferrer">Prof. Junwei Liang</a>, and co-supervision of <a href="https://www.yingcong.me/" target="_blank" rel="noopener noreferrer">Prof. Yingcong Chen</a>. During my master's studies, I was co-supervised by <a href="https://personal.hkust-gz.edu.cn/lqyang/" target="_blank" rel="noopener noreferrer">Prof. Liuqing Yang</a>.
-                    </p>
-                    <p>
-                      Prior to this, I have spent over a year as a 5G network engineer at <a href="https://www.huawei.com/Huawei">Huawei</a>. There, I served as one of the technical leaders for the delivery of High-speed Railway 4G & 5G base station project in Jiangxi Province. I earned the bachelor's degree in Electronic Information Science and Technology from <a href="https://www.sysu.edu.cn/">Sun Yat-sen University</a>, supervised by <a href="https://sece.sysu.edu.cn/szll/js/zngz/1408949.htm" target="_blank" rel="noopener noreferrer">Prof. Bin Rao</a>.
-                    </p>
-                    <p>
-                      My research interest is Embodied AI, especially <span style="color: #FF0066">Navigation</span>.
-                    </p>
-                    <!-- <p>
-                      <span style="color: #FF0066">I am looking for a research internship. If you have suitable opportunities, please feel free to contact me.</span>
-                    </p> -->
-                    <p style="text-align:center">
-                      <a href="mailto:zgong313@connect.hkust-gz.edu.cn"> <i class="fas fa-envelope"></i> Email</a> &nbsp;/&nbsp;
-                      <a href="https://scholar.google.com/citations?user=ze2Wh9EAAAAJ&hl=en"> <i class="fas fa-graduation-cap"></i> Scholar</a> &nbsp;/&nbsp;
-                      <a href="https://github.com/zeying-gong"> <i class="fab fa-github"></i> Github</a> &nbsp;/&nbsp;
-                      <a href="CV/简历_20260912.pdf" target="_blank" rel="noopener noreferrer"> <i class="fas fa-file-lines"></i> Resume</a>
-                    </p>
-                  </td>
-                  <td style="padding:2.5%;width:40%;max-width:40%">
-                    <a href="img/profile-picture.jpeg"><img style="width:100%;max-width:100%;object-fit: cover;" alt="profile photo" src="img/profile-picture.jpeg" class="hoverZoomLink"></a>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
+  <body id="top">
+    <!-- Sticky Navigation -->
+    <header class="site-nav">
+      <div class="nav-inner">
+        <a href="#top" class="nav-brand" id="nav-brand">Zeying Gong</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#about" id="nav-about">About</a>
+          <a href="#news" id="nav-news">News</a>
+          <a href="#highlights" id="nav-highlights">Demos</a>
+          <a href="#publications" id="nav-pubs">Publications</a>
+          <a href="#experience" id="nav-exp">Experience</a>
+          <a href="#awards" id="nav-awards">Awards</a>
+        </nav>
+        <div class="nav-controls">
+          <button class="lang-toggle" id="lang-toggle" type="button" aria-label="切换为中文" title="切换为中文 / Switch to English">
+            <span class="lang-opt active" data-lang-opt="en">EN</span>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <span class="lang-opt" data-lang-opt="zh">中</span>
+          </button>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <i class="fas fa-moon" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
 
-            <!-- News Section -->
-            <table style="width:110%;border:0px;border-spacing:5px;border-collapse:separate;margin-right:auto;margin-left:auto;margin-top:10px;">
-              <tbody>
-                <tr>
-                  <td colspan="2">
-                    <h2>News</h2>
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">
-                    <span class="badge badge-light text-dark" style="font-size: 1.0rem; font-weight: 500;">09/2026</span>
-                  </th>
-                  <td>
-                    🎉 One paper accepted to <strong>CoRL 2026</strong>. 
-                    <a href="https://openreview.net/forum?id=4M7C3PsA78#discussion" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> AIDA-OWMM ]
-                    </a>
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">
-                    <span class="badge badge-light text-dark" style="font-size: 1.0rem; font-weight: 500;">06/2026</span>
-                  </th>
-                  <td>
-                    🚀 Two papers accepted to <strong>IROS 2026</strong>.
-                    <a href="https://zeying-gong.github.io/projects/flux/" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> FLUX ]
-                    </a>
-                    <a href="https://hutslib.github.io/NavThinker.dc.html" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> NavThinker ]
-                    </a>
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">
-                    <span class="badge badge-light text-dark" style="font-size: 1.0rem; font-weight: 500;">01/2026</span>
-                  </th>
-                  <td>
-                    🎉 One paper accepted to <strong>RAL 2026</strong>. 
-                    <a href="https://zeying-gong.github.io/projects/ascent/" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> ASCENT ]
-                    </a>
-                    <a href="https://mp.weixin.qq.com/s/kg4c9H_tS-I4xoJaOW-dXg" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-newspaper" style="margin-right: 4px;"></i> 视觉语言导航 ]
-                    </a>
-                  </td>
-                </tr>
-                
-              </tbody>
-            </table>
+    <main class="container">
+      <!-- Hero / About Section -->
+      <section class="hero-section" id="about">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-heading">
+              <h1 class="hero-name" id="bio-name">Zeying Gong</h1>
+              <span class="hero-alt-name" id="bio-alt-name">龚泽颖</span>
+            </div>
+            <p class="hero-role" id="bio-role">Third-Year Ph.D. Student in Artificial Intelligence · HKUST (Guangzhou)</p>
+            <div class="hero-bio">
+              <p id="bio-p1">I am a third-year Ph.D. student in Artificial Intelligence at <a class="org-inline" href="https://www.hkust-gz.edu.cn/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/hkustgz.png" alt="">HKUST (Guangzhou)</a>, advised by <a href="https://junweiliang.me/" target="_blank" rel="noopener noreferrer">Prof. Junwei Liang</a> and co-supervised by <a href="https://www.yingcong.me/" target="_blank" rel="noopener noreferrer">Prof. Yingcong Chen</a> (previously co-supervised by <a href="https://personal.hkust-gz.edu.cn/lqyang/" target="_blank" rel="noopener noreferrer">Prof. Liuqing Yang</a> during my M.Phil.). My research focuses on generalist embodied intelligence, particularly VLA and WAM, with a growing interest in agentic embodied systems for autonomous reasoning and physical interaction. My work emphasizes generalization across tasks and embodiments, with real-world validation on diverse robotic platforms.</p>
+              <p id="bio-p2">I have conducted embodied AI research at <a class="org-inline" href="https://www.mondorobotics.com/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/mondo.png" alt="">Mondo Robotics</a>, <a class="org-inline" href="https://www.xiaomiev.com/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/xiaomi.png" alt="">Xiaomi EV</a>, <a class="org-inline" href="https://om-ai.com/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/omai.png" alt="">Om AI Research</a>, and <a class="org-inline" href="https://jacobi.ai/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/jacobi.png" alt="">Jacobi.ai</a>. Previously, I worked as a 5G network engineer at <a class="org-inline" href="https://www.huawei.com/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/huawei.png" alt="">Huawei</a>, leading High-Speed Railway 4G/5G base station delivery in Jiangxi Province. I received my B.Eng. from <a class="org-inline" href="https://www.sysu.edu.cn/" target="_blank" rel="noopener noreferrer"><img class="inline-org-logo" src="img/logos/sysu.png" alt="">Sun Yat-sen University</a>, advised by <a href="https://sece.sysu.edu.cn/szll/js/zngz/1408949.htm" target="_blank" rel="noopener noreferrer">Prof. Bin Rao</a>.</p>
+            </div>
+            <div class="interest-tags" id="interest-tags">
+              <span class="interest-tag">Embodied AI</span>
+              <span class="interest-tag">Agentic Robotics</span>
+              <span class="interest-tag">World-Action Models</span>
+            </div>
+            <div class="hero-actions">
+              <a class="action-btn primary" id="link-resume" href="CV/Zeying_Gong_Resume_EN.pdf" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-file-lines"></i> Resume
+              </a>
+              <a class="action-btn" id="link-scholar" href="https://scholar.google.com/citations?user=ze2Wh9EAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-graduation-cap"></i> Google Scholar
+              </a>
+              <a class="action-btn" id="link-github" href="https://github.com/zeying-gong" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a class="action-btn" id="link-email" href="mailto:zgong313@connect.hkust-gz.edu.cn">
+                <i class="fas fa-envelope"></i> Email
+              </a>
+            </div>
+          </div>
+          <div class="hero-photo-wrap">
+            <a href="img/profile-headshot.jpg">
+              <img class="hero-photo" src="img/profile-headshot.jpg" alt="Zeying Gong" style="object-position: center 20%;">
+            </a>
+          </div>
+        </div>
+      </section>
 
-            <!-- Publications Section -->
-            <table style="width:110%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-              <tbody>
-                <tr>
-                  <td colspan="2">
-                    <h2>Publications</h2> 
-                    <p>My research aims to develop <b>generalist embodied agents</b> that can understand and interact with complex real-world environments. My current interests lie in <b>learning world and action representations from large-scale egocentric experience</b>, enabling scalable and generalizable robot navigation and manipulation.</p>
-                    <p>The following are my representative papers.</p>
-                  </td>
-                </tr>
-                <!-- FLUX Paper - HIGHLIGHTED -->
-                <tr style="background-color: #dbf1f1;">
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/flux_gif_demo.gif" alt="FLUX" width="180" style="border-style: none; max-height: 180px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="robosense" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      FLUX: Accelerating Cross-Embodiment Generative Navigation Policies via Rectified Flow and Static-to-Dynamic Learning
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                      <strong>Zeying Gong*</strong>, 
-                      Yangyi Zhong*,
-                      Yiyi Ding*,
-                      Tianshuai Hu,
-                      Guoyang Zhao,
-                      Lingdong Kong,
-                      Rong Li,
-                      Jiadi You,
-                      Junwei Liang
-                    </div>
-                    <em>IROS</em>, 2026
-                    <a href="https://arxiv.org/abs/2603.12806" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://zeying-gong.github.io/projects/flux/" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                    </a>
-                    <a href="" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <a href="https://mp.weixin.qq.com/s/uZaxDyTfdU_jXgvyrmjhGw" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-newspaper" style="margin-right: 4px;"></i> 视觉语言导航 ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A unified navigation policy trained via rectified flow imitation learning and GRPO reinforcement learning, validated on humanoid, quadruped, and wheeled robots.</p>
-                  </td>
-                </tr>
-                <!-- Ascent Paper - HIGHLIGHTED -->
-                <tr style="background-color: #dbf1f1;">
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/ascent.gif" alt="Ascent" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <!-- 论文名独立div，设置底部间距 -->
-                    <div style="margin-bottom: 5px;">
-                      <span id="ascent" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                        Stairway to Success: An Online Floor-Aware Zero-Shot Object-Goal Navigation Framework via LLM-Driven Coarse-to-Fine Exploration
-                      </span>
-                    </div>
-                    <!-- 作者名独立div，无需额外br，天然换行 -->
-                    <div style="margin-bottom: 5px;">
-                      <strong>Zeying Gong</strong>, 
-                      Rong Li,
-                      Tianshuai Hu,
-                      Ronghe Qiu,
-                      Lingdong Kong,
-                      Lingfeng Zhang,
-                      Guoyang Zhao,
-                      Yiyi Ding,
-                      Junwei Liang
-                    </div>
+      <!-- News Section -->
+      <section class="section" id="news">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-news">News</h2>
+        </div>
+        <div class="news-list">
+          <div class="news-item">
+            <span class="news-date">09/2026</span>
+            <div class="news-body" id="news-corl26">
+              🎉 One paper accepted to <strong>CoRL 2026</strong>.
+              <a class="inline-pill" href="https://openreview.net/forum?id=4M7C3PsA78#discussion" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> AIDA-OWMM</a>
+            </div>
+          </div>
+          <div class="news-item">
+            <span class="news-date">06/2026</span>
+            <div class="news-body" id="news-iros26">
+              🚀 Two papers accepted to <strong>IROS 2026</strong>.
+              <a class="inline-pill" href="https://zeying-gong.github.io/projects/flux/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> FLUX</a>
+              <a class="inline-pill" href="https://hutslib.github.io/NavThinker.dc.html" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> NavThinker</a>
+            </div>
+          </div>
+          <div class="news-item">
+            <span class="news-date">01/2026</span>
+            <div class="news-body" id="news-ral26">
+              🎉 One paper accepted to <strong>RA-L 2026</strong>.
+              <a class="inline-pill" href="https://zeying-gong.github.io/projects/ascent/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> ASCENT</a>
+              <a class="inline-pill" href="https://mp.weixin.qq.com/s/kg4c9H_tS-I4xoJaOW-dXg" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> 视觉语言导航</a>
+            </div>
+          </div>
+        </div>
+      </section>
 
-                    <em>RAL</em>, 2026
+      <!-- Selected Robot Demos Section (Real-World + Simulation) -->
+      <section class="section" id="highlights">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-highlights">Selected Robot Demos</h2>
+          <p class="section-subtitle" id="subtitle-highlights">Real-world deployment and large-scale simulation across quadruped, humanoid, and wheeled-legged platforms</p>
+        </div>
 
-                    <a href="https://arxiv.org/abs/2505.23019" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://zeying-gong.github.io/projects/ascent/" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                    </a>
-                    <a href="https://github.com/Zeying-Gong/ascent" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <a href="https://mp.weixin.qq.com/s/kg4c9H_tS-I4xoJaOW-dXg" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-newspaper" style="margin-right: 4px;"></i> 视觉语言导航 ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">An LLM-driven hierarchical navigation framework that enables robots to navigate multi-floor buildings and find target objects through coarse-to-fine exploration strategy.</p>
-                  </td>
-                </tr>
-          
-                <!-- Falcon Paper - HIGHLIGHTED -->
-                <tr style="background-color: #dbf1f1;">
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/falcon.gif" alt="Falcon" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="falcon" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      From Cognition to Precognition: A Future-Aware Framework for Social Navigation
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    <strong>Zeying Gong</strong>,
-                    Tianshuai Hu,
-                    Ronghe Qiu,
-                    Junwei Liang
-                    </div>
-                    <em>ICRA</em>, 2025
+        <!-- Block 1: Real-World Deployment (Left: TrackWAM, Center: FLUX Multi-Robot, Right: FutureNav) -->
+        <div class="demo-group">
+          <h3 class="demo-group-label" id="demo-label-real"><i class="fas fa-robot"></i> Real-World Deployment</h3>
+          <div class="highlights-grid">
+            <a class="highlight-card" href="#trackwam">
+              <div class="highlight-media">
+                <img src="img/trackwam_2x3.gif" alt="TrackWAM real-world deployment">
+              </div>
+              <div class="highlight-content">
+                <div class="highlight-badges">
+                  <span class="highlight-badge">TrackWAM</span>
+                  <span class="robot-pill"><img class="robot-icon" src="img/icons/quadruped.png" alt="Quadruped">Unitree Go2</span>
+                </div>
+                <h4 class="highlight-title">Embodied Visual Tracking</h4>
+                <p class="highlight-desc" id="hl-desc-1">367M world-action model running onboard at 100.2 ms in crowds, walkways, and indoors.</p>
+              </div>
+            </a>
+            <a class="highlight-card" href="#flux">
+              <div class="highlight-media">
+                <img src="img/flux_real_2x3.gif?v=3" alt="FLUX cross-embodiment deployment">
+              </div>
+              <div class="highlight-content">
+                <div class="highlight-badges">
+                  <span class="highlight-badge">FLUX</span>
+                  <span class="robot-pill"><img class="robot-icon" src="img/icons/humanoid.png" alt="Humanoid">G1</span>
+                  <span class="robot-pill"><img class="robot-icon" src="img/icons/quadruped.png" alt="Quadruped">Go2</span>
+                  <span class="robot-pill"><img class="robot-icon" src="img/icons/go2w.svg" alt="Wheeled-legged">Go2-W</span>
+                </div>
+                <h4 class="highlight-title">Cross-Embodiment Navigation</h4>
+                <p class="highlight-desc" id="hl-desc-3">Rectified Flow + GRPO unified policy deployed zero-shot on Unitree G1, Go2, and Go2-W.</p>
+              </div>
+            </a>
+            <a class="highlight-card" href="#futurenav">
+              <div class="highlight-media">
+                <img src="img/futurenav_real_2x3.gif?v=3" alt="FutureNav real-world deployment">
+              </div>
+              <div class="highlight-content">
+                <div class="highlight-badges">
+                  <span class="highlight-badge">FutureNav</span>
+                  <span class="robot-pill"><img class="robot-icon" src="img/icons/quadruped.png" alt="Quadruped">Unitree Go2</span>
+                </div>
+                <h4 class="highlight-title">Vision-and-Language Navigation</h4>
+                <p class="highlight-desc" id="hl-desc-2">4B unified world-action model following long-horizon language instructions in real offices.</p>
+              </div>
+            </a>
+          </div>
+        </div>
 
-                    <a href="https://arxiv.org/abs/2409.13244" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://zeying-gong.github.io/projects/falcon/" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                    </a>
-                    <a href="https://github.com/Zeying-Gong/Falcon" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <a href="https://mp.weixin.qq.com/s/NT8Wk6N3S_mQwN_f39Arog" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-newspaper" style="margin-right: 4px;"></i> 量子位 ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A future-aware social navigation framework that predicts human intentions and proactively plans collision-free paths in crowded environments.</p>
-                  </td>
-                </tr>
-                <!-- NavThinker -->
-                <tr style="background-color: #dbf1e1;">
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/navthinker_cut.gif" alt="NavThinker" width="180" style="border-style: none; max-height: 180px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="robosense" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      NavThinker: Action-Conditioned World Models for Coupled Prediction and Planning in Social Navigation                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                      Tianshuai Hu, 
-                      <strong>Zeying Gong</strong>, 
-                      Lingdong Kong, 
-                      XiaoDong Mei, 
-                      Yiyi Ding,
-                      Qi Zeng, 
-                      Ao Liang, 
-                      Rong Li, 
-                      Yangyi Zhong, 
-                      Junwei Liang
-                    </div>
-                    <em>IROS</em>, 2026
-                    <a href="https://arxiv.org/abs/2603.15359" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://hutslib.github.io/NavThinker/" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                    </a>
-                    <a href="https://github.com/hutslib/NavThinker" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <a href="https://mp.weixin.qq.com/s/qZt0YnvVzRJ3D0OeGNWYNA" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-newspaper" style="margin-right: 4px;"></i> 视觉语言导航 ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A future-aware framework with a action-conditioned world model for single/multi-robot social navigation, validated on the Unitree Go2 quadruped robot.</p>
-                  </td>
-                </tr>
-                <!-- FutureNav -->
-                <tr style="background-color: #dbf1e1;">
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/futurenav.gif" alt="FLUX" width="180" style="border-style: none; max-height: 180px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="robosense" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      FutureNav: Unified World-Action Modeling for Vision-and-Language Navigation                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                      Lingfeng Zhang*,
-                      <strong>Zeying Gong*</strong>,
-                      Xiaoshuai Hao,
-                      Haoxiang Fu,
-                      Qiang Zhang,
-                      Mingliang Zhou,
-                      Hangjun Ye,
-                      Xiaojun Liang,
-                      Junwei Liang,
-                      Wenbo Ding,
-                    </div>
-                    <em>Preprint</em>, 2026
-                    <a href="https://arxiv.org/abs/2606.30367" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://linglingxiansen.github.io/FutureNav/" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                    </a>
-                    <a href="https://github.com/linglingxiansen/FutureNav" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <a href="https://mp.weixin.qq.com/s/xq7Y-dxG9BT7BIiIl0jPVA" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-newspaper" style="margin-right: 4px;"></i> 视觉语言导航 ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">FutureNav is a VLM‑based unified world‑action modeling framework that optimizes action policy, inverse/forward dynamics, and future generation objectives.</p>
-                  </td>
-                </tr>
-                <!-- AIDA-OWMM -->
-              <!-- Look Before You Move -->
-              <tr>
-                <td style="padding:20px; width:25%; vertical-align:middle">
-                  <img src="img/ovmm.png" 
-                      alt="Look Before You Move" 
-                      width="180" 
-                      style="border-style: none; max-height: 180px; object-fit: cover; border-radius: 8px;">
-                </td>
+        <!-- Block 2: Simulation Benchmarks (Left: TrackWAM EVT, Center: Falcon SocialNav, Right: FutureNav VLN) -->
+        <div class="demo-group">
+          <h3 class="demo-group-label" id="demo-label-sim"><i class="fas fa-cubes"></i> Simulation Benchmarks</h3>
+          <div class="highlights-grid">
+            <a class="highlight-card" href="#trackwam">
+              <div class="highlight-media">
+                <img src="img/sim_trackwam_evt.gif?v=3" alt="TrackWAM EVT-Bench and ForkTrack-Bench">
+              </div>
+              <div class="highlight-content">
+                <div class="highlight-badges">
+                  <span class="highlight-badge" id="sim-badge-1">Habitat &amp; Isaac Sim · EVT</span>
+                </div>
+                <h4 class="highlight-title">TrackWAM · EVT &amp; ForkTrack</h4>
+                <p class="highlight-desc" id="sim-desc-1">Embodied visual tracking across EVT-Bench (STT/DT/AT) and ForkTrack-Bench (STT/DT/BFT).</p>
+              </div>
+            </a>
+            <a class="highlight-card" href="#falcon">
+              <div class="highlight-media">
+                <img src="img/sim_falcon_socialnav.gif" alt="Falcon Habitat SocialNav">
+              </div>
+              <div class="highlight-content">
+                <div class="highlight-badges">
+                  <span class="highlight-badge" id="sim-badge-3">Habitat · SocialNav</span>
+                </div>
+                <h4 class="highlight-title">Falcon · Social-HM3D / MP3D</h4>
+                <p class="highlight-desc" id="sim-desc-3">Future-aware social navigation anticipating pedestrian motion for collision-free crowd traversal.</p>
+              </div>
+            </a>
+            <a class="highlight-card" href="#futurenav">
+              <div class="highlight-media">
+                <img src="img/sim_futurenav_vln.gif?v=2" alt="FutureNav Habitat VLN">
+              </div>
+              <div class="highlight-content">
+                <div class="highlight-badges">
+                  <span class="highlight-badge" id="sim-badge-2">Habitat · VLN</span>
+                </div>
+                <h4 class="highlight-title">FutureNav · R2R / RxR</h4>
+                <p class="highlight-desc" id="sim-desc-2">Continuous vision-and-language navigation with egocentric observations and top-down trajectory rollout.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
 
-                <td width="75%" valign="middle">
-                  <div style="margin-bottom: 5px;">
-                    <span id="look-before-you-move" 
-                          class="papertitle" 
-                          style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation
-                    </span>
+      <!-- Publications Section (Strict Reverse-Chronological Order, Static Teaser/Method Figures, <= 2-line Summaries) -->
+      <section class="section" id="publications">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-pubs">Publications</h2>
+        </div>
+        <p class="pub-intro" id="pub-intro-1">My research aims to develop <b>generalist embodied agents</b> that can understand, reason, and act in complex physical environments. My work explores <b>VLA and WAM for generalizable robot navigation</b>, with an emphasis on cross-task and cross-embodiment generalization. I am currently exploring <b>agentic approaches to embodied reasoning and physical interaction</b>, extending these capabilities towards mobile manipulation and whole-body autonomy.</p>
+        <p class="pub-legend" id="pub-intro-2">Publications are listed in reverse chronological order (* Equal contribution, <sup>&dagger;</sup> Corresponding author).</p>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter publications">
+          <button class="filter-btn active" type="button" data-filter="all"><span class="filter-label" data-en="All" data-zh="全部">All</span> <span class="filter-count">23</span></button>
+          <button class="filter-btn" type="button" data-filter="first"><span class="filter-label" data-en="First-Author" data-zh="第一作者">First-Author</span> <span class="filter-count">7</span></button>
+          <button class="filter-btn" type="button" data-filter="nav"><span class="filter-label" data-en="Navigation & Tracking" data-zh="导航与跟踪">Navigation &amp; Tracking</span> <span class="filter-count">12</span></button>
+          <button class="filter-btn" type="button" data-filter="vla"><span class="filter-label" data-en="Manipulation & Spatial" data-zh="操作与空间推理">Manipulation &amp; Spatial</span> <span class="filter-count">3</span></button>
+          <button class="filter-btn" type="button" data-filter="other"><span class="filter-label" data-en="Driving & Others" data-zh="自动驾驶与其他">Driving &amp; Others</span> <span class="filter-count">8</span></button>
+        </div>
+
+        <div class="pub-list" id="pub-table">
+          <!-- 1. TrackWAM (Nov 29, 2026) -->
+          <article class="pub-item" data-tags="first nav">
+            <div class="pub-media contain">
+              <img src="img/trackwam_method.png" alt="TrackWAM">
+            </div>
+            <div class="pub-content">
+              <span id="trackwam" class="pub-title">TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking</span>
+              <div class="pub-authors"><strong>Zeying Gong</strong>, Heting Ying, Peng Liu, ..., Tiancheng Zhao<sup>&dagger;</sup>, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2611.39292" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://zeying-gong.github.io/TrackWAM-Web/" data-zh-href="https://zeying-gong.github.io/TrackWAM-Web/?lang=zh" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/Zeying-Gong/TrackWAM" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                <a class="pub-link" href="https://huggingface.co/datasets/zgong313/ForkTrack-Bench" target="_blank" rel="noopener noreferrer"><i class="fas fa-database"></i> Dataset</a>
+              </div>
+              <p class="pub-desc">A 367M world-action model coupling spatial supervision with future-conditioned flow matching for visual tracking, deployed onboard Unitree Go2 at 100.2 ms.</p>
+            </div>
+          </article>
+
+          <!-- 2. RevolveVLN (Nov 26, 2026) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/revolvevln.png" alt="RevolveVLN">
+            </div>
+            <div class="pub-content">
+              <span id="revolvevln" class="pub-title">RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation</span>
+              <div class="pub-authors">Yilin Jia*, Yangyi Zhong*, ..., <strong>Zeying Gong</strong>, ..., Junfeng Fan<sup>&dagger;</sup>, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2611.35950" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://yilinj10.github.io/RevolveVLN/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/YilinJ10/RevolveVLN" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">An evolving egocentric memory framework maintaining streaming spatial representations for long-horizon vision-language navigation.</p>
+            </div>
+          </article>
+
+          <!-- 3. Road Infrastructure Perception (Oct 24, 2026) -->
+          <article class="pub-item" data-tags="other">
+            <div class="pub-media contain">
+              <img src="img/roadinfra.png" alt="Road Infrastructure Perception">
+            </div>
+            <div class="pub-content">
+              <span id="roadinfra" class="pub-title">Road Infrastructure Perception for Autonomous Driving: Taxonomy, Representations, Tasks, and Challenges</span>
+              <div class="pub-authors">Guoyang Zhao, Weiqing Qi, ..., <strong>Zeying Gong</strong>, Dezong Zhao, Jun Ma</div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2610.33758" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+              </div>
+              <p class="pub-desc">A function-oriented survey unifying geometric-structural, functional-spatial, and regulatory-semantic road infrastructure perception for autonomous driving.</p>
+            </div>
+          </article>
+
+          <!-- 4. GeoReader (Oct 13, 2026) -->
+          <article class="pub-item" data-tags="vla">
+            <div class="pub-media contain">
+              <img src="img/georeader.png" alt="GeoReader">
+            </div>
+            <div class="pub-content">
+              <span id="georeader" class="pub-title">GeoReader: Learning Latent Geometry for Spatial Reasoning in Vision-Language Models</span>
+              <div class="pub-authors">Rong Li*, Shijie Li*, ..., <strong>Zeying Gong</strong>, Baoxiong Jia<sup>&dagger;</sup>, Junwei Liang<sup>&dagger;</sup>, Siyuan Huang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2610.18694" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://iris0329.github.io/georeader-homepage/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/iris0329/GeoReader" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">A latent geometric learning framework injecting structured 3D spatial priors into vision-language models for 3D spatial reasoning.</p>
+            </div>
+          </article>
+
+          <!-- 5. Look Before You Move (CoRL 2026) -->
+          <article class="pub-item" data-tags="vla">
+            <div class="pub-media contain">
+              <img src="img/ovmm.png" alt="Look Before You Move">
+            </div>
+            <div class="pub-content">
+              <span id="look-before-you-move" class="pub-title">Look Before You Move: Agent-Interface-Aligned Supervision for Open-World Mobile Manipulation</span>
+              <div class="pub-authors">Ronghe Qiu, Teli Ma, Jiaming Zhou, <strong>Zeying Gong</strong>, Yiting He, Qiang Huang, Junwei Liang</div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">CoRL, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2610.15572" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://connerqiu.github.io/look-before-you-move/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+              </div>
+              <p class="pub-desc">Agent-interface-aligned supervision coordinating active perception and high-level skills for open-world mobile manipulation.</p>
+            </div>
+          </article>
+
+          <!-- 6. AECNav (Aug 11, 2026) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/aecnav.png" alt="AECNav">
+            </div>
+            <div class="pub-content">
+              <span id="aecnav" class="pub-title">AECNav: Active Evidence Consolidation for Efficient Zero-Shot Open-Vocabulary Object Navigation</span>
+              <div class="pub-authors">Guanlin Liu, Shaobin Ling, Renyuan Liu, <strong>Zeying Gong</strong>, Junjie Hu<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2608.10817" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://basaermi.github.io/aecnav-website/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+              </div>
+              <p class="pub-desc">Active evidence consolidation reducing decision latency and improving target grounding in zero-shot open-vocabulary object navigation.</p>
+            </div>
+          </article>
+
+          <!-- 7. SPARK-VLN (Jul 18, 2026) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/sparkvln.png" alt="SPARK-VLN">
+            </div>
+            <div class="pub-content">
+              <span id="sparkvln" class="pub-title">Token-Wise Latent Streaming from Slow Reasoners to Fast Planners for Dynamic Vision Language Navigation</span>
+              <div class="pub-authors">Tianshuai Hu, Yangyi Zhong, <strong>Zeying Gong</strong>, ..., Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2607.16806" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://hutslib.github.io/SPARK-VLN.dc.html" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+              </div>
+              <p class="pub-desc">A dual-system VLN framework streaming VLM hidden states token-by-token to a fast flow-matching planner for dynamic crowds.</p>
+            </div>
+          </article>
+
+          <!-- 8. FutureNav (Jun 29, 2026) -->
+          <article class="pub-item" data-tags="first nav">
+            <div class="pub-media contain">
+              <img src="img/futurenav_teaser.png" alt="FutureNav">
+            </div>
+            <div class="pub-content">
+              <span id="futurenav" class="pub-title">FutureNav: Unified World-Action Modeling for Vision-and-Language Navigation</span>
+              <div class="pub-authors">Lingfeng Zhang*, <strong>Zeying Gong*</strong>, Xiaoshuai Hao<sup>&dagger;</sup>, ..., Junwei Liang, Wenbo Ding<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2606.30367" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://linglingxiansen.github.io/FutureNav/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/linglingxiansen/FutureNav" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                <a class="pub-link" href="https://mp.weixin.qq.com/s/xq7Y-dxG9BT7BIiIl0jPVA" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> 视觉语言导航</a>
+              </div>
+              <p class="pub-desc">A 4B VLM-based world-action model jointly optimizing action policy, forward/inverse dynamics, and future prediction for VLN.</p>
+            </div>
+          </article>
+
+          <!-- 9. ISARC 2026 (Jun 22, 2026) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/isarc2026.png" alt="ISARC 2026">
+            </div>
+            <div class="pub-content">
+              <span id="isarc2026" class="pub-title">Vision-Language Navigation for Indoor Construction Site Inspection using Quadruped Robots</span>
+              <div class="pub-authors">Qihua Chen, Xianfei Yin<sup>&dagger;</sup>, <strong>Zeying Gong</strong>, Zihua Zhu</div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">ISARC, 2026</span>
+                <a class="pub-link" href="https://doi.org/10.22260/ISARC2026/0084" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+              </div>
+              <p class="pub-desc">A BIM-guided two-stage vision-language navigation framework for quadruped robots inspecting multi-floor indoor construction sites.</p>
+            </div>
+          </article>
+
+          <!-- 10. AffordanceVLA (Jun 4, 2026) -->
+          <article class="pub-item" data-tags="vla">
+            <div class="pub-media contain">
+              <img src="img/affordancevla.png" alt="AffordanceVLA">
+            </div>
+            <div class="pub-content">
+              <span id="affordancevla" class="pub-title">AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding</span>
+              <div class="pub-authors">Qize Yu*, Jiadi You*, ..., <strong>Zeying Gong</strong>, ..., Junwei Liang<sup>&dagger;</sup>, Yingcong Chen<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2606.06155" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://skywalker-yqz.github.io/AffordanceVLA/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/Skywalker-yqz/AffordanceVLA" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">A unified VLA framework bridging vision, language, and manipulation via structured affordance forecasting.</p>
+            </div>
+          </article>
+
+          <!-- 11. TS-1M Traffic Sign Recognition (Mar 24, 2026) -->
+          <article class="pub-item" data-tags="other">
+            <div class="pub-media contain">
+              <img src="img/ts1m.png" alt="TS-1M">
+            </div>
+            <div class="pub-content">
+              <span id="ts1m" class="pub-title">Traffic Sign Recognition in Autonomous Driving: Dataset, Benchmark, and Field Experiment</span>
+              <div class="pub-authors">Guoyang Zhao*, Weiqing Qi*, ..., <strong>Zeying Gong</strong>, ..., Ming Liu, Jun Ma</div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2603.23034" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://guoyangzhao.github.io/projects/ts1m" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/guoyangzhao/TS1M-Traffic-Sign" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">Introduces TS-1M, a million-scale 454-class traffic sign dataset and diagnostic benchmark with real-world driving validation.</p>
+            </div>
+          </article>
+
+          <!-- 12. NavThinker (IROS 2026) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/navthinker_method.png" alt="NavThinker">
+            </div>
+            <div class="pub-content">
+              <span id="navthinker" class="pub-title">NavThinker: Action-Conditioned World Models for Coupled Prediction and Planning in Social Navigation</span>
+              <div class="pub-authors">Tianshuai Hu, <strong>Zeying Gong</strong>, Lingdong Kong, ..., Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">IROS, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2603.15359" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://hutslib.github.io/NavThinker/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/hutslib/NavThinker" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                <a class="pub-link" href="https://mp.weixin.qq.com/s/qZt0YnvVzRJ3D0OeGNWYNA" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> 视觉语言导航</a>
+              </div>
+              <p class="pub-desc">An action-conditioned world model coupling implicit future imagination and planning for social navigation on Unitree Go2.</p>
+            </div>
+          </article>
+
+          <!-- 13. FLUX (IROS 2026) -->
+          <article class="pub-item" data-tags="first nav">
+            <div class="pub-media contain">
+              <img src="img/flux_teaser.png" alt="FLUX">
+            </div>
+            <div class="pub-content">
+              <span id="flux" class="pub-title">FLUX: Accelerating Cross-Embodiment Generative Navigation Policies via Rectified Flow and Static-to-Dynamic Learning</span>
+              <div class="pub-authors"><strong>Zeying Gong*</strong>, Yangyi Zhong*, Yiyi Ding*, Tianshuai Hu, ..., Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">IROS, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2603.12806" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://zeying-gong.github.io/projects/flux/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/Zeying-Gong/FLUX" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                <a class="pub-link" href="https://mp.weixin.qq.com/s/uZaxDyTfdU_jXgvyrmjhGw" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> 视觉语言导航</a>
+              </div>
+              <p class="pub-desc">A unified navigation policy trained via Rectified Flow and GRPO, deployed zero-shot on humanoid, quadruped, and wheeled robots.</p>
+            </div>
+          </article>
+
+          <!-- 14. ASCENT (RAL 2026) -->
+          <article class="pub-item" data-tags="first nav">
+            <div class="pub-media contain">
+              <img src="img/ascent_teaser.png" alt="ASCENT">
+            </div>
+            <div class="pub-content">
+              <span id="ascent" class="pub-title">Stairway to Success: An Online Floor-Aware Zero-Shot Object-Goal Navigation Framework via LLM-Driven Coarse-to-Fine Exploration</span>
+              <div class="pub-authors"><strong>Zeying Gong</strong>, Rong Li, Tianshuai Hu, Ronghe Qiu, ..., Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">RA-L, 2026</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2505.23019" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://zeying-gong.github.io/projects/ascent/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/Zeying-Gong/ascent" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                <a class="pub-link" href="https://mp.weixin.qq.com/s/kg4c9H_tS-I4xoJaOW-dXg" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> 视觉语言导航</a>
+              </div>
+              <p class="pub-desc">An LLM-driven hierarchical framework for zero-shot multi-floor object-goal navigation with coarse-to-fine exploration on Unitree Go2.</p>
+            </div>
+          </article>
+
+          <!-- 15. RoboSense Challenge (IROS Technical Report 2025) -->
+          <article class="pub-item" data-tags="other">
+            <div class="pub-media contain">
+              <img src="img/robosense_teaser.png" alt="RoboSense Challenge">
+            </div>
+            <div class="pub-content">
+              <span id="robosense" class="pub-title">The RoboSense Challenge: Sense Anything, Navigate Anywhere, Adapt Across Platforms</span>
+              <div class="pub-authors">Lingdong Kong*, Shaoyuan Xie*, <strong>Zeying Gong*</strong>, ..., Junwei Liang, ..., Ziwei Liu, et al.</div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">IROS Tech. Report, 2025</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2601.05014" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://robosense2025.github.io/" target="_blank" rel="noopener noreferrer"><i class="fas fa-trophy"></i> Challenge</a>
+                <a class="pub-link" href="https://robosense2025.github.io/track2" target="_blank" rel="noopener noreferrer"><i class="fas fa-route"></i> Track 2</a>
+                <a class="pub-link" href="https://github.com/robosense2025/track2" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">An international robotics benchmark challenge for generalizable perception and navigation; co-organized Track 2 (Social Navigation) at IROS 2025.</p>
+            </div>
+          </article>
+
+          <!-- 16. Vision-Language-Action Models Survey (Dec 18, 2025) -->
+          <article class="pub-item" data-tags="other">
+            <div class="pub-media contain">
+              <img src="img/vla_survey_02.png" alt="VLA Survey">
+            </div>
+            <div class="pub-content">
+              <span id="vla_survey" class="pub-title">Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future</span>
+              <div class="pub-authors">Tianshuai Hu*, Xiaolu Liu*, ..., <strong>Zeying Gong</strong>, ..., Ziwei Liu<sup>&dagger;</sup>, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2025</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2512.16760" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://worldbench.github.io/vla4ad" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/worldbench/awesome-vla-for-ad" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">A comprehensive survey on vision-language-action models for autonomous driving, reviewing methodology, benchmarks, and future directions.</p>
+            </div>
+          </article>
+
+          <!-- 17. SocialNav-Map (Nov 15, 2025) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/socialnav_map.png" alt="SocialNav-Map">
+            </div>
+            <div class="pub-content">
+              <span id="socialnav_map" class="pub-title">SocialNav-Map: Dynamic Mapping with Human Trajectory Prediction for Zero-Shot Social Navigation</span>
+              <div class="pub-authors">Lingfeng Zhang, Erjia Xiao, ..., <strong>Zeying Gong</strong>, ..., Xiaojun Liang<sup>&dagger;</sup>, ..., Wenbo Ding<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2025</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2511.12232" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://github.com/linglingxiansen/SocialNav-Map" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">A dynamic occupancy mapping framework integrating human trajectory prediction for zero-shot social navigation in crowds.</p>
+            </div>
+          </article>
+
+          <!-- 18. BUMP (ICDIP 2025) -->
+          <article class="pub-item" data-tags="other">
+            <div class="pub-media contain">
+              <img src="img/bump.png" alt="BUMP">
+            </div>
+            <div class="pub-content">
+              <span id="bump" class="pub-title">BUMP: A Boundary-Aware Active Learning Framework for Point Cloud Semantic Segmentation</span>
+              <div class="pub-authors">Leying Zhang, Yan Liu, <strong>Zeying Gong</strong>, Peng Zhang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">ICDIP, 2025</span>
+                <a class="pub-link" href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13709/137090O/BUMP--a-boundary-aware-active-learning-framework-for-point/10.1117/12.3073283.full" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+              </div>
+              <p class="pub-desc">A boundary-aware active learning method fusing geometric features and uncertainty for sparse-supervised point cloud segmentation.</p>
+            </div>
+          </article>
+
+          <!-- 19. SD-OVON (May 24, 2025) -->
+          <article class="pub-item" data-tags="nav">
+            <div class="pub-media contain">
+              <img src="img/sd_ovon_method.png" alt="SD-OVON">
+            </div>
+            <div class="pub-content">
+              <span id="sd_ovon" class="pub-title">SD-OVON: A Semantics-aware Dataset and Benchmark Generation Pipeline for Open-Vocabulary Object Navigation in Dynamic Scenes</span>
+              <div class="pub-authors">Dicong Qiu*, Jiadi You*, <strong>Zeying Gong</strong>, Ronghe Qiu, Hui Xiong, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge">Preprint, 2025</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2505.18881" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://sd-ovon.github.io" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+              </div>
+              <p class="pub-desc">A semantics-aware dataset and benchmark generation pipeline for open-vocabulary object navigation in dynamic indoor scenes.</p>
+            </div>
+          </article>
+
+          <!-- 20. Falcon (ICRA 2025) -->
+          <article class="pub-item" data-tags="first nav">
+            <div class="pub-media contain">
+              <img src="img/falcon_teaser.png" alt="Falcon">
+            </div>
+            <div class="pub-content">
+              <span id="falcon" class="pub-title">From Cognition to Precognition: A Future-Aware Framework for Social Navigation</span>
+              <div class="pub-authors"><strong>Zeying Gong</strong>, Tianshuai Hu, Ronghe Qiu, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">ICRA, 2025</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2409.13244" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://zeying-gong.github.io/projects/falcon/" target="_blank" rel="noopener noreferrer"><i class="fas fa-home"></i> Home</a>
+                <a class="pub-link" href="https://github.com/Zeying-Gong/Falcon" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+                <a class="pub-link" href="https://mp.weixin.qq.com/s/NT8Wk6N3S_mQwN_f39Arog" target="_blank" rel="noopener noreferrer"><i class="fas fa-newspaper"></i> 量子位</a>
+              </div>
+              <p class="pub-desc">A future-aware social navigation framework forecasting human trajectories to proactively plan collision-free paths in crowds.</p>
+            </div>
+          </article>
+
+          <!-- 21. PatchMixer (IJCAI Workshop 2024) -->
+          <article class="pub-item" data-tags="first other">
+            <div class="pub-media contain">
+              <img src="img/PatchMixer.png" alt="PatchMixer">
+            </div>
+            <div class="pub-content">
+              <span id="patchmixer" class="pub-title">PatchMixer: A Patch-Mixing Architecture for Long-Term Time Series Forecasting</span>
+              <div class="pub-authors"><strong>Zeying Gong</strong>, Yujin Tang, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">IJCAI Workshop, 2024</span>
+                <a class="pub-link" href="https://arxiv.org/abs/2310.00655" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://github.com/Zeying-Gong/PatchMixer" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">An efficient CNN architecture for long-term time series forecasting widely adopted in the community (<strong>160+ citations</strong>).</p>
+            </div>
+          </article>
+
+          <!-- 22. PostRainBench (ICLR Workshop 2024) -->
+          <article class="pub-item" data-tags="other">
+            <div class="pub-media contain">
+              <img src="img/PostRainBench.png" alt="PostRainBench">
+            </div>
+            <div class="pub-content">
+              <span id="postrainbench" class="pub-title">PostRainBench: A comprehensive benchmark and a new model for precipitation forecasting</span>
+              <div class="pub-authors">Yujin Tang, Jiaming Zhou, Xiang Pan, <strong>Zeying Gong</strong>, Junwei Liang<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">ICLR Workshop, 2024</span>
+                <a class="pub-link" href="https://www.climatechange.ai/papers/iclr2024/34" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://github.com/yyyujintang/PostRainBench" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+              <p class="pub-desc">A comprehensive benchmark and spatiotemporal model advancing multi-source precipitation forecasting.</p>
+            </div>
+          </article>
+
+          <!-- 23. ISAR (CIE 2021) -->
+          <article class="pub-item" data-tags="first other">
+            <div class="pub-media contain">
+              <img src="img/Isar.png" alt="ISAR">
+            </div>
+            <div class="pub-content">
+              <span id="isar" class="pub-title">Cluster Unmanned Aerial Vehicle Electromagnetic Calculations and Applications</span>
+              <div class="pub-authors"><strong>Zeying Gong</strong>, Bin Rao<sup>&dagger;</sup></div>
+              <div class="pub-meta">
+                <span class="venue-badge peer">CIE, 2021</span>
+                <a class="pub-link" href="https://ieeexplore.ieee.org/document/10027968" target="_blank" rel="noopener noreferrer"><i class="fas fa-file"></i> Paper</a>
+                <a class="pub-link" href="https://xueshu.baidu.com/usercenter/paper/show?paperid=1y5h0x901c2406n0rv4n0cg0d5482032&site=xueshu_se" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-alt"></i> Patent</a>
+              </div>
+              <p class="pub-desc">Electromagnetic scattering modeling and practical applications for clustered unmanned aerial vehicle formations.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience & Education Section -->
+      <section class="section" id="experience">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-exp">Experience &amp; Education</h2>
+        </div>
+        <div class="exp-edu-stack">
+          <div>
+            <h3 class="sub-heading" id="sub-edu"><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="edu-grid">
+              <div class="edu-card">
+                <div class="edu-head">
+                  <img class="org-logo" src="img/logos/hkustgz.png" alt="HKUST(GZ)">
+                  <div class="edu-meta" id="edu-phd-head">
+                    <div class="timeline-org">HKUST (Guangzhou)</div>
+                    <div class="timeline-period">2024.09 – Present</div>
                   </div>
-
-                  <div style="margin-bottom: 5px;">
-                    Ronghe Qiu,
-                    Teli Ma,
-                    Jiaming Zhou,
-                    <strong>Zeying Gong</strong>,
-                    Yiting He,
-                    Qiang Huang,
-                    Junwei Liang
+                </div>
+                <div id="edu-phd-body">
+                  <div class="timeline-role">Ph.D. in Artificial Intelligence</div>
+                  <p class="timeline-note">Advised by Prof. Junwei Liang and co-supervised by Prof. Yingcong Chen.</p>
+                </div>
+              </div>
+              <div class="edu-card">
+                <div class="edu-head">
+                  <img class="org-logo" src="img/logos/hkustgz.png" alt="HKUST(GZ)">
+                  <div class="edu-meta" id="edu-mphil-head">
+                    <div class="timeline-org">HKUST (Guangzhou)</div>
+                    <div class="timeline-period">2022.09 – 2024.07</div>
                   </div>
-
-                  <em>CoRL</em>, 2026
-
-                  <a href="https://openreview.net/pdf?id=4M7C3PsA78" 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                    [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                  </a>
-
-                  <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">
-                    An agent-interface-aligned supervision framework for open-world mobile manipulation, enabling embodied agents to anticipate interaction outcomes before execution.
-                  </p>
-                </td>
-              </tr>
-              <!-- AffordanceVLA -->
-              <tr>
-                <td style="padding:20px; width:25%; vertical-align:middle">
-                  <img src="img/affordancevla.png" 
-                      alt="AffordanceVLA" 
-                      width="180" 
-                      style="border-style: none; max-height: 180px; object-fit: cover; border-radius: 8px;">
-                </td>
-
-                <td width="75%" valign="middle">
-                  <div style="margin-bottom: 5px;">
-                    <span id="affordancevla" 
-                          class="papertitle" 
-                          style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding
-                    </span>
+                </div>
+                <div id="edu-mphil-body">
+                  <div class="timeline-role">M.Phil. in Artificial Intelligence</div>
+                  <p class="timeline-note">Advised by Prof. Junwei Liang and co-supervised by Prof. Liuqing Yang.</p>
+                </div>
+              </div>
+              <div class="edu-card">
+                <div class="edu-head">
+                  <img class="org-logo" src="img/logos/sysu.png" alt="Sun Yat-sen University">
+                  <div class="edu-meta" id="edu-bs-head">
+                    <div class="timeline-org">Sun Yat-sen University</div>
+                    <div class="timeline-period">2017.09 – 2021.07</div>
                   </div>
+                </div>
+                <div id="edu-bs-body">
+                  <div class="timeline-role">B.Eng. in Electronic Information</div>
+                  <p class="timeline-note">Advised by Prof. Bin Rao.</p>
+                </div>
+              </div>
+            </div>
+          </div>
 
-                  <div style="margin-bottom: 5px;">
-                    Qize Yu*,
-                    Jiadi You*,
-                    Yuran Wang,
-                    Jiaqi Liang,
-                    Bowen Ping,
-                    Yang Tian,
-                    Yue Chen,
-                    Minghong Cai,
-                    <strong>Zeying Gong</strong>,
-                    Ruihai Wu,
-                    Yinchuan Li,
-                    Junwei Liang,
-                    Yingcong Chen
+          <div>
+            <h3 class="sub-heading" id="sub-exp"><i class="fas fa-briefcase"></i> Industry &amp; Research Experience</h3>
+            <div class="timeline-list">
+              <div class="timeline-card">
+                <img class="org-logo" src="img/logos/mondo.png" alt="Mondo Robotics">
+                <div class="timeline-body" id="exp-mondo">
+                  <div class="timeline-top">
+                    <span class="timeline-org">Mondo Robotics</span>
+                    <span class="timeline-period">2026.08 – Present</span>
                   </div>
+                  <div class="timeline-role">Algorithm Intern · Shenzhen, China</div>
+                  <p class="timeline-note">Humanoid loco-manipulation and whole-body interactive navigation with unified world-language-action modeling.</p>
+                </div>
+              </div>
+              <div class="timeline-card">
+                <img class="org-logo" src="img/logos/xiaomi.png" alt="Xiaomi EV">
+                <div class="timeline-body" id="exp-xiaomi">
+                  <div class="timeline-top">
+                    <span class="timeline-org">Xiaomi EV</span>
+                    <span class="timeline-period">2026.05 – 2026.08</span>
+                  </div>
+                  <div class="timeline-role">Algorithm Intern · Beijing, China</div>
+                  <p class="timeline-note">Developed FutureNav (4B unified world-action model for VLN) with distributed training and Unitree Go2 deployment.</p>
+                </div>
+              </div>
+              <div class="timeline-card">
+                <img class="org-logo" src="img/logos/omai.png" alt="Om AI Research">
+                <div class="timeline-body" id="exp-omai">
+                  <div class="timeline-top">
+                    <span class="timeline-org">Om AI Research</span>
+                    <span class="timeline-period">2025.05 – 2025.12</span>
+                  </div>
+                  <div class="timeline-role">Algorithm Intern · Hangzhou, China</div>
+                  <p class="timeline-note">Built VLM-driven tour-guide navigation on Unitree G1 (ROS 2 / FAST-LIO2) and TrackWAM visual tracking.</p>
+                </div>
+              </div>
+              <div class="timeline-card">
+                <img class="org-logo" src="img/logos/jacobi.png" alt="Jacobi.ai">
+                <div class="timeline-body" id="exp-jacobi">
+                  <div class="timeline-top">
+                    <span class="timeline-org">Jacobi.ai</span>
+                    <span class="timeline-period">2023.05 – 2023.11</span>
+                  </div>
+                  <div class="timeline-role">Algorithm Intern · Guangzhou, China</div>
+                  <p class="timeline-note">Indoor SLAM, visual perception, and LLM-driven interaction for autonomous retail shelf-restocking robots.</p>
+                </div>
+              </div>
+              <div class="timeline-card">
+                <img class="org-logo" src="img/logos/huawei.png" alt="Huawei">
+                <div class="timeline-body" id="exp-huawei">
+                  <div class="timeline-top">
+                    <span class="timeline-org">Huawei</span>
+                    <span class="timeline-period">2021.08 – 2022.10</span>
+                  </div>
+                  <div class="timeline-role">5G Network Engineer · Nanchang &amp; Dongguan, China</div>
+                  <p class="timeline-note">Technical lead for High-Speed Railway 4G/5G base station delivery, end-to-end monitoring, and MetaAAU field validation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-                  <em>arXiv</em>, 2026
+      <!-- Awards Section -->
+      <section class="section" id="awards">
+        <div class="section-header">
+          <h2 class="section-title" id="heading-awards">Honors &amp; Awards</h2>
+        </div>
+        <div class="awards-list" id="awards-table">
+          <div class="award-row">
+            <span class="award-date">10/2025</span>
+            <span class="award-name">Fifth Place Award</span>
+            <span class="award-org">Shanghai AI Lab</span>
+            <span class="award-note">InternUtopia VLN Challenge at IROS 2025</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">09/2024</span>
+            <span class="award-name">Postgraduate Studentship for PhD</span>
+            <span class="award-org">HKUST(GZ)</span>
+            <span class="award-note">CNY 15,000 per month</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">05/2023</span>
+            <span class="award-name">Outstanding Award</span>
+            <span class="award-org">Shandong Information Industry Association</span>
+            <span class="award-note">Top 6 in Qilu Weather Algorithm Challenge</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">02/2023</span>
+            <span class="award-name">Champion</span>
+            <span class="award-org">HKUST(GZ)</span>
+            <span class="award-note">Campus Squash Tournament</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">09/2022</span>
+            <span class="award-name">Postgraduate Studentship for MPhil</span>
+            <span class="award-org">HKUST(GZ)</span>
+            <span class="award-note">CNY 10,000 per month</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">08/2022</span>
+            <span class="award-name">Outstanding Individual Award</span>
+            <span class="award-org">Huawei Jiangxi Office</span>
+            <span class="award-note">Top 10</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">12/2021</span>
+            <span class="award-name">"Future Star" Award</span>
+            <span class="award-org">Huawei</span>
+            <span class="award-note">Top 20%</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">10/2020</span>
+            <span class="award-name">Academic Excellence Award</span>
+            <span class="award-org">Sun Yat-sen University</span>
+            <span class="award-note">Top 20%</span>
+          </div>
+          <div class="award-row">
+            <span class="award-date">10/2019</span>
+            <span class="award-name">Third Prize</span>
+            <span class="award-org">Guangdong Education Department</span>
+            <span class="award-note">Top 8% in Electronic Design Competition</span>
+          </div>
+        </div>
+      </section>
+    </main>
 
-                  <a href="https://arxiv.org/abs/2606.06155"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                    [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                  </a>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span id="footer-copy">© 2026 Zeying Gong · Last updated Dec 2026</span>
+        <a href="#top" id="footer-top">Back to top ↑</a>
+      </div>
+    </footer>
 
-                  <a href="https://skywalker-yqz.github.io/AffordanceVLA/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                    [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                  </a>
-
-                  <a href="https://github.com/Skywalker-yqz/AffordanceVLA"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                    [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                  </a>
-
-                  <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">
-                    A unified VLA framework that bridges vision, language, and action through structured affordance forecasting, enabling robots to reason about what to manipulate, where to interact, and how to act.
-                  </p>
-                </td>
-              </tr>
-                <!-- RoboSense Challenge -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/robosense_teaser.png" alt="RoboSense Challenge" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="robosense" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      The RoboSense Challenge: Sense Anything, Navigate Anywhere, Adapt Across Platforms
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    Lingdong Kong, Shaoyuan Xie, <strong>Zeying Gong</strong>, Ye Li, Meng Chu, Ao Liang, Yuhao Dong, Tianshuai Hu, Ronghe Qiu, Rong Li, Hanjiang Hu, Dongyue Lu, Wei Yin, Wenhao Ding, Linfeng Li, Hang Song, Wenwei Zhang, Yuexin Ma, Junwei Liang, et al.
-                    </div>
-                    <em>IROS Technical Report</em>, 2025
-                    <a href="https://arxiv.org/abs/2601.05014" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://robosense2025.github.io/" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-trophy" style="margin-right: 4px;"></i> Challenge ]
-                    </a>
-                    <a href="https://robosense2025.github.io/track2" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-route" style="margin-right: 4px;"></i> Track 2 ]
-                    </a>
-                    <a href="https://github.com/robosense2025/track2" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A large-scale international robotics challenge focusing on generalizable perception and navigation. Co-organized and hosted Track 2 on social navigation at IROS 2025.</p>
-                  </td>
-                </tr>
-
-                <!-- Vision-Language-Action Models Survey -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/vla_survey_02.png" alt="VLA Survey" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="vla_survey" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      Vision-Language-Action Models for Autonomous Driving: Past, Present, and Future
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    Tianshuai Hu, Xiaolu Liu, Song Wang, Yiyao Zhu, Ao Liang, Lingdong Kong, Guoyang Zhao, <strong>Zeying Gong</strong>, Jun Cen, Zhiyu Huang, Xiaoshuai Hao, Linfeng Li, Hang Song, Xiangtai Li, Jun Ma, Shaojie Shen, Jianke Zhu, Dacheng Tao, Ziwei Liu, Junwei Liang
-                    </div>
-                    <em>Preprint</em>, 2025
-                    <a href="https://worldbench.github.io/assets_common/papers/vla4ad.pdf" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://worldbench.github.io/vla4ad" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-home" style="margin-right: 4px;"></i> Home ]
-                    </a>
-                    <a href="https://github.com/worldbench/awesome-vla-for-ad" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A comprehensive survey on vision-language-action models for autonomous driving, covering past developments, current state-of-the-art, and future directions.</p>
-                  </td>
-                </tr>
-
-                <!-- SocialNav-Map -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/socialnav_map.png" alt="SocialNav-Map" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="socialnav_map" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      SocialNav-Map: Dynamic Mapping with Human Trajectory Prediction for Zero-Shot Social Navigation
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    Lingfeng Zhang, Erjia Xiao, Xiaoshuai Hao, Haoxiang Fu, <strong>Zeying Gong</strong>, Long Chen, Xiaojun Liang, Renjing Xu, Hangjun Ye, Wenbo Ding
-                    </div>
-                    <em>Preprint</em>, 2025
-                    <a href="https://arxiv.org/abs/2511.12232" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://github.com/linglingxiansen/SocialNav-Map" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A dynamic mapping framework that integrates human trajectory prediction for zero-shot social navigation in crowded environments.</p>
-                  </td>
-                </tr>
-
-                <!-- BUMP -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/bump.png" alt="BUMP" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="bump" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      	BUMP: A Boundary-Aware Active Learning Framework for Point Cloud Semantic Segmentation
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    Leying Zhang, Yan Liu, <strong>Zeying Gong</strong>, Zhang Peng
-                    </div>
-                    <em>ICDIP</em>, 2025
-                    <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/13709/137090O/BUMP--a-boundary-aware-active-learning-framework-for-point/10.1117/12.3073283.full" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A boundary-aware active learning method that enhances sparse-supervised point cloud semantic segmentation via geometric feature and model uncertainty fusion.</p> 
-                  </td>
-                </tr>
-                
-                <!-- PatchMixer Paper -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/PatchMixer.png" alt="PatchMixer" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="patchmixer" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      PatchMixer: A Patch-Mixing Architecture for Long-Term Time Series Forecasting
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    <strong>Zeying Gong</strong>,
-                    Yujin Tang,
-                    Junwei Liang
-                    </div>
-                    <em>IJCAI Workshop</em>, 2024
-                    <a href="https://arxiv.org/abs/2310.00655" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://github.com/Zeying-Gong/PatchMixer" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">An efficient CNN framework for long-term time series forecasting that has been widely adopted in the community with <strong>over 100 citations</strong>.</p>
-                  </td>
-                </tr>
-
-                <!-- PostRainBench Paper -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/PostRainBench.png" alt="PostRainBench" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="postrainbench" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      PostRainBench: A comprehensive benchmark and a new model for precipitation forecasting
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    Yujin Tang,
-                    Jiaming Zhou,
-                    Xiang Pan,
-                    <strong>Zeying Gong</strong>,
-                    Junwei Liang
-                    </div>
-                    <em>ICLR Workshop</em>, 2024
-                    <a href="https://www.climatechange.ai/papers/iclr2024/34" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://github.com/yyyujintang/PostRainBench" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fab fa-github" style="margin-right: 4px;"></i> Code ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">A comprehensive benchmark and novel model for precipitation forecasting, advancing weather prediction capabilities.</p>
-                  </td>
-                </tr>
-
-                <!-- ISAR Paper -->
-                <tr>
-                  <td style="padding:20px; width:25%; vertical-align:middle">
-                    <img src="img/Isar.png" alt="ISAR" width="180" style="border-style: none; max-height: 160px; object-fit: cover; border-radius: 8px;">
-                  </td>
-                  <td width="75%" valign="middle">
-                    <div style="margin-bottom: 5px;">
-                    <span id="isar" class="papertitle" style="font-weight: 500; color: #1a1a1a; font-size: 17px;">
-                      Cluster Unmanned Aerial Vehicle Electromagnetic Calculations and Applications
-                    </span>
-                    </div>
-                    <div style="margin-bottom: 5px;">
-                    <strong>Zeying Gong</strong>,
-                    Bin Rao
-                    </div>
-                    <em>CIE</em>, 2021
-                    <a href="https://ieeexplore.ieee.org/document/10027968" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file" style="margin-right: 4px;"></i> Paper ]
-                    </a>
-                    <a href="https://xueshu.baidu.com/usercenter/paper/show?paperid=1y5h0x901c2406n0rv4n0cg0d5482032&site=xueshu_se" target="_blank" rel="noopener noreferrer" style="margin: 0 6px; color: #000dff; text-decoration: none;">
-                      [ <i class="fas fa-file-alt" style="margin-right: 4px;"></i> Patent ]
-                    </a>
-                    <p style="font-size: 16px; margin-top: 2px; margin-bottom: 20px;">Research on electromagnetic calculations for clustered UAV systems with practical applications in unmanned aerial vehicle operations.</p>
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-
-            <table style="width:100%; border:0px; border-spacing:0px; border-collapse:separate; margin-right:auto; margin-left:auto; table-layout: fixed;">
-              <tbody>
-                <tr>
-                  <td colspan="4" style="padding:20px 0px 10px 0px;">
-                    <h2>Awards</h2>
-                  </td>
-                </tr>
-                
-                <tr style="font-weight: 600; color: #333; font-size: 1.0rem; background-color: #f9f9f9;">
-                  <td style="width: 12%; padding: 8px;">Date</td>
-                  <td style="width: 35%; padding: 8px;">Award</td>
-                  <td style="width: 28%; padding: 8px;">Organization</td>
-                  <td style="width: 25%; padding: 8px;">Note</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">10/2025</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Fifth Place Award</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">Shanghai AI Lab</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">InternUtopia VLN Challenge at IROS 2025</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">09/2024</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Postgraduate Studentship for PhD</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">HKUST(GZ)</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">CNY 15,000 per month</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">05/2023</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Outstanding Award</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">Shandong Information Industry Association</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">Top 6 in Qilu Weather Algorithm Challenge</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">02/2023</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Champion</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">HKUST(GZ)</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">Campus Squash Tournament</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">09/2022</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Postgraduate Studentship for MPhil</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">HKUST(GZ)</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">CNY 10,000 per month</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">08/2022</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Outstanding Individual Award</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">Huawei Jiangxi Office</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">Top 10</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">12/2021</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>"Future Star" Award</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">Huawei</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">Top 20%</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">10/2020</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Academic Excellence Award</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">Sun Yat-sen University</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">Top 20%</td>
-                </tr>
-            
-                <tr>
-                  <td style="padding:10px 8px; vertical-align:top;">10/2019</td>
-                  <td style="padding:10px 8px; vertical-align:top;"><strong>Third Prize</strong></td>
-                  <td style="padding:10px 8px; vertical-align:top;">Guangdong Education Department</td>
-                  <td style="padding:10px 8px; vertical-align:top; color: #666;">Top 8% in Electronic Design Competition</td>
-                </tr>
-            
-              </tbody>
-            </table>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <script src="js/i18n.js?v=20261202m"></script>
   </body>
 </html>
