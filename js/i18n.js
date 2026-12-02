@@ -25,12 +25,11 @@
     "Investors' Choice Award": "最受投资人青睐奖",
     "HKUST INNOTECH": "港科大科创嘉年华（INNOTECH）",
     "Autonomous Retail Robot (Jacobi.ai)": "自主零售补货机器人（雅可比机器人）",
-    "Finalist (Top 6)": "决赛前六（Finalist）",
-    "Qilu Weather AI Algorithm Challenge": "齐鲁气象智能算法挑战赛",
-    "Shandong Information Industry Association": "山东省信息产业协会",
-    'Outstanding Individual (Top 10) & "Future Star"': '优秀个人（前 10）& “明日之星”',
-    "Huawei": "华为",
-    "Incl. 2021 Service Breakthrough Award": "含 2021 服务新赛道突破奖"
+    "Outstanding Individual Award": "优秀个人奖",
+    "Service Breakthrough Award": "服务新赛道突破奖",
+    "Huawei (Jiangxi Office)": "华为（江西代表处）",
+    "Individual Performance Recognition": "个人年度卓越贡献表彰",
+    "Team Award · 4G/5G Network Delivery": "团队荣誉 · 4G/5G 网络交付"
   };
 
   const LINK_LABEL_ZH = [
@@ -131,7 +130,7 @@
     ["#service-card", '<div class="service-row"><span class="service-label"><i class="fas fa-sitemap"></i> 国际赛事联合组织</span><div class="service-val"><a href="https://robosense2025.github.io/track2" target="_blank" rel="noopener noreferrer"><strong>IROS 2025 RoboSense Challenge</strong></a> — Track 2（社交导航赛道）联合组织者</div></div><div class="service-row"><span class="service-label"><i class="fas fa-magnifying-glass"></i> 顶会与顶刊审稿人</span><div class="service-val"><span class="venue-chips"><span class="venue-chip">ICRA</span><span class="venue-chip">IROS</span><span class="venue-chip">IEEE RA-L</span><span class="venue-chip">IEEE T-ASE</span><span class="venue-chip">IEEE T-ITS</span><span class="venue-chip">ACM THRI</span></span></div></div><div class="service-row"><span class="service-label"><i class="fas fa-certificate"></i> 专利成果</span><div class="service-val">集群无人机电磁计算发明专利（<a href="https://xueshu.baidu.com/usercenter/paper/show?paperid=1y5h0x901c2406n0rv4n0cg0d5482032&site=xueshu_se" target="_blank" rel="noopener noreferrer">专利链接</a>）</div></div>'],
     ["#sub-honors", '<i class="fas fa-trophy"></i> 精选荣誉'],
     ["#sub-athletics", '<i class="fas fa-person-running"></i> 运动与综合风采'],
-    ["#athletics-grid", '<div class="athletics-card"><span class="athletics-icon"><i class="fas fa-trophy"></i></span><div><div class="athletics-title">冠军 — 港科广校园壁球比赛</div><div class="athletics-sub">2023 · 香港科技大学（广州）</div></div></div><div class="athletics-card"><span class="athletics-icon"><i class="fas fa-medal"></i></span><div><div class="athletics-title">完赛奖牌 — 中国大学生马拉松联赛</div><div class="athletics-sub">2018 · 中山大学站（中国大学生体育协会 &amp; 阿里体育）</div></div></div>'],
+    ["#athletics-grid", '<div class="athletics-card"><span class="athletics-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="14.2" cy="8.2" rx="4.6" ry="6" transform="rotate(38 14.2 8.2)"/><path d="M11.6 5.4l5.2 5.4M10.4 8.2l5 5.2M14.3 4.2l-3.6 7.8M17.2 6.8l-3.4 7.4" stroke-width="1.05" opacity="0.65"/><path d="M10.2 13.4l-5.6 6.2" stroke-width="2.2"/><circle cx="19.5" cy="17.2" r="1.7" fill="currentColor" stroke="none"/></svg></span><div><div class="athletics-title">冠军 — 港科广校园壁球比赛</div><div class="athletics-sub">2023 · 香港科技大学（广州）</div></div></div><div class="athletics-card"><span class="athletics-icon" aria-hidden="true"><i class="fas fa-person-running"></i></span><div><div class="athletics-title">完赛奖牌 — 中国大学生马拉松联赛</div><div class="athletics-sub">2018 · 中山大学站（中国大学生体育协会 &amp; 阿里体育）</div></div></div>'],
     ["#footer-copy", "© 2026 龚泽颖（Zeying Gong）· 更新于 2026 年 12 月"],
     ["#footer-top", "返回顶部 ↑"]
   ];
