@@ -909,6 +909,22 @@ a:hover {
   font-weight: 600;
 }
 
+.timeline-bullets {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 13.2px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.timeline-bullets li strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* ---------- Service, Honors & Athletics ---------- */
 .honors-stack {
   display: flex;
