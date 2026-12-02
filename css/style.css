@@ -904,6 +904,11 @@ a:hover {
   line-height: 1.5;
 }
 
+.timeline-note strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 /* ---------- Service, Honors & Athletics ---------- */
 .honors-stack {
   display: flex;
